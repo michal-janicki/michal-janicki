@@ -1,6 +1,6 @@
 ## 👋 Hi there!
 <!-- Add a quick bio about you, use emojis to emphatize concepts -->
-#### I am Michał, Fullstack dev at EPAM. I specialize in AI and IoT solutions.
+#### I'm Michał, Senior Software AI Engineer at Keeper.ai. I specialize in AI solutions.
 
 
 <!-- List your skills, link them to their repository so it's easy to browse them -->
