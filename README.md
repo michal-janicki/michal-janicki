@@ -2,21 +2,16 @@
 
 
 <!-- Add a quick bio about you, use emojis to emphatize concepts -->
-#### Senior Software Engineer with 7+ years building production software across web, backend, and cloud infrastructure. I take ownership of complex work from problem framing and architecture through implementation, deployment, and ongoing operation. I make technical decisions with the whole system in view, balancing product goals, reliability, and maintainability. Recent work has focused on AI agent platforms and the infrastructure behind them.
+#### Senior AI Product & Platform Engineer (7+ years) building production software across TypeScript, Python, AI agents, and cloud infrastructure.
 
-## 🪪 Certifications and Training
+I operate best in high-ownership environments where one engineer takes messy problems from framing and architecture through implementation, deployment, and production reliability—balancing product outcomes with pragmatic engineering.
 
-AWS Certified Cloud Practitioner - 10/2023
+Recent highlights: 
+• Autonomous AI coding-agent platform: designed and shipped a system turning chat, issue-tracker, PR-review, and error-monitoring signals into pull requests via isolated cloud agents and automated review gates (Claude Code, Codex, Gemini CLI, GCP/K8s). 
+• Applied AI & product delivery: shipped free-text-to-structured preference extraction, enterprise RAG assistants, voice bots, and A/B-tested web onboarding flows. 
+• Infrastructure & migrations at scale: led an AWS → GCP migration and CI/CD overhaul cutting cloud spend by ~$10K/month, and previously migrated 100,000+ IoT devices from Google IoT to AWS IoT Core.
 
-AI Devs 2 - 02/2024 
 
-Introduction to IoT Security (by Securitum) - 03/2024
-
-Web Application Frontend Security (by Securitum) - 09/2021
-
-SmartTesting (by Devstyle) - 06/2021
-
-Frontend Architecture (by Devstyle) - 05/2022
 
 
 ## 🐝 Links
